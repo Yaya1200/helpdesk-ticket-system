@@ -297,6 +297,7 @@ async function main() {
   // Update ticket counter
   await prisma.ticketCounter.update({
     where: { id: 'singleton' },
+    
     data: { count: ticketCount },
   });
 
