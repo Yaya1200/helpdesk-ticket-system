@@ -1,0 +1,30 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+
+# Environment variables (Ignores ALL .env variations EXCEPT .env.example)
+.env
+.env*
+!.env.example
+
+# Next.js build output & cache
+.next/
+out/
+build/
+
+# Node dependencies
+node_modules/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc / OS / IDE
+.DS_Store
+*.pem
+.vercel
+.vscode/
+.idea/
